@@ -1,0 +1,18 @@
+{
+  "name": "el-asador",
+  "private": true,
+  "description": "Regulá el fuego y serví cada corte en el punto que pidieron los invitados.",
+  "scripts": {
+    "test": "node tests/reglas.mjs && node tests/puntaje.mjs && node tests/offline.mjs",
+    "build": "node tools/build.cjs",
+    "check": "node tools/build.cjs --check && node tests/offline.mjs",
+    "art": "node art/encode.cjs cortes quincho amigos && node art/logo.cjs"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.0",
+    "sharp": "0.35.6"
+  }
+}
